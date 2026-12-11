@@ -1,4 +1,4 @@
-# Health Demand - Sistema de Predicción y Gestión de Demanda de Turnos Médicos
+# Health Demand — Sistema de Predicción y Gestión de Demanda de Turnos Médicos
 
 **Simulación Laboral No Country | Cohorte S-1226 — Equipo 10 | Vertical: Healthtech & Data Analytics**
 
@@ -23,7 +23,7 @@ Dado el perfil multidisciplinario del equipo (Análisis Funcional, Diseño UX/UI
 Datasets Históricos (CSV) ──▶ Auditoría & Limpieza (*_clean.csv) ──▶ EDA & Pronóstico (14-30 días) ──▶ Diseño UX/UI (Figma) ──▶ Dashboard Interactivo BI
 ```
 
-------
+---
 
 ## Estructura del Repositorio
 
@@ -47,14 +47,14 @@ s-1226-equipo-10/
 | Integrante | Rol | Responsabilidades Principales |
 | :--- | :--- | :--- |
 | **Gabriela Moran** | Functional Analyst | Reglas de negocio, catálogo de KPIs, umbrales de alertas, historias de usuario, gestión en GitHub, QA funcional y presentación ejecutiva. |
-| **Andrea Barrera y Azucena Rodríguez** │ UX/UI Designer | Arquitectura de información, wireframes, prototipo interactivo en Figma, sistema visual de alertas y diseño de presentación final. |
+| **Andrea Barrera y Azucena Rodríguez** | UX/UI Designer | Arquitectura de información, wireframes, prototipo interactivo en Figma, sistema visual de alertas y diseño de presentación final. |
 | **Joel Serrato** | Data Analyst Jr. | Auditoría de calidad de datos (`*_clean.csv`), análisis de capacidad/ocupación, tabla de proyección futura (14–30 días) y modelado estrella en BI. |
 | **Alexander Sandoval** | Data Analyst Jr. | EDA de estacionalidad, tendencias mensuales, días/horarios pico, crecimiento por especialidad y páginas temporales en BI. |
 | **Josué Mayoral** | Data Analyst Jr. | EDA de cancelaciones, ausentismo (`No-Show`), reprogramaciones, días de anticipación, factor de ajuste y vistas de pérdida de turnos en BI. |
 
-------
+---
 
-## Hoja de Ruta (Etapas del Proyecto)
+## 🗓️ Hoja de Ruta (Etapas del Proyecto)
 * **Etapa 1:** Definición Funcional, Reglas de Negocio y Contrato de Datos.
 * **Etapa 2:** Auditoría de Calidad de Datos (`*_clean.csv`) y Diseño UI en Figma.
 * **Etapa 3:** Análisis Exploratorio (EDA) y Proyección de Demanda (14–30 días).
