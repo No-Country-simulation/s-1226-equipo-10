@@ -1,4 +1,4 @@
-# Health Demand — Sistema de Predicción y Gestión de Demanda de Turnos Médicos
+# Health Demand - Sistema de Predicción y Gestión de Demanda de Turnos Médicos
 
 **Simulación Laboral No Country | Cohorte S-1226 — Equipo 10 | Vertical: Healthtech & Data Analytics**
 
