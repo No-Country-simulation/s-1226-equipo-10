@@ -46,11 +46,13 @@ s-1226-equipo-10/
 
 | Integrante | Rol | Responsabilidades Principales |
 | :--- | :--- | :--- |
-| **Gabriela Moran** | Functional Analyst | Reglas de negocio, catálogo de KPIs, umbrales de alertas, historias de usuario, gestión en GitHub, QA funcional y presentación ejecutiva. |
-| **Andrea Barrera y Azucena Rodríguez** | UX/UI Designer | Arquitectura de información, wireframes, prototipo interactivo en Figma, sistema visual de alertas y diseño de presentación final. |
-| **Joel Serrato** | Data Analyst Jr. | Auditoría de calidad de datos (`*_clean.csv`), análisis de capacidad/ocupación, tabla de proyección futura (14–30 días) y modelado estrella en BI. |
-| **Alexander Sandoval** | Data Analyst Jr. | EDA de estacionalidad, tendencias mensuales, días/horarios pico, crecimiento por especialidad y páginas temporales en BI. |
-| **Josué Mayoral** | Data Analyst Jr. | EDA de cancelaciones, ausentismo (`No-Show`), reprogramaciones, días de anticipación, factor de ajuste y vistas de pérdida de turnos en BI. |
+| **Gabriela Moran** | Functional Analyst | Definición funcional, reglas de negocio, KPIs, historias de usuario y QA funcional |
+| **Joel Serrato** | Data Analyst | Limpieza y calidad de datos (`*_clean.csv`), EDA y modelado predictivo |
+| **Alexander Sandoval** | Data Analyst | Análisis exploratorio de datos (EDA), estacionalidad y métricas de demanda |
+| **Josué Mayoral** | Data Analyst | Análisis de estados de turno, cancelaciones/ausentismo y validación de datos |
+| **Alejandro Peppo** | Analista de BI | Modelado de datos en BI, construcción del Dashboard interactivo (4 vistas) y conexión con pronósticos |
+| **Andrea Barrera** | UX/UI Designer | Arquitectura de información, wireframes y prototipo interactivo en Figma |
+| **Azucena Beatriz Rodríguez** | UX/UI Designer | Sistema visual, semáforo de alertas y diseño de interfaz en Figma |
 
 ---
 
