@@ -47,7 +47,7 @@ s-1226-equipo-10/
 | Integrante | Rol | Responsabilidades Principales |
 | :--- | :--- | :--- |
 | **Gabriela Moran** | Functional Analyst | Reglas de negocio, catálogo de KPIs, umbrales de alertas, historias de usuario, gestión en GitHub, QA funcional y presentación ejecutiva. |
-| **Andrea Barrera y Azucena Rodríguez** *(Completar nombre)* | UX/UI Designer | Arquitectura de información, wireframes, prototipo interactivo en Figma, sistema visual de alertas y diseño de presentación final. |
+| **Andrea Barrera y Azucena Rodríguez** │ UX/UI Designer | Arquitectura de información, wireframes, prototipo interactivo en Figma, sistema visual de alertas y diseño de presentación final. |
 | **Joel Serrato** | Data Analyst Jr. | Auditoría de calidad de datos (`*_clean.csv`), análisis de capacidad/ocupación, tabla de proyección futura (14–30 días) y modelado estrella en BI. |
 | **Alexander Sandoval** | Data Analyst Jr. | EDA de estacionalidad, tendencias mensuales, días/horarios pico, crecimiento por especialidad y páginas temporales en BI. |
 | **Josué Mayoral** | Data Analyst Jr. | EDA de cancelaciones, ausentismo (`No-Show`), reprogramaciones, días de anticipación, factor de ajuste y vistas de pérdida de turnos en BI. |
