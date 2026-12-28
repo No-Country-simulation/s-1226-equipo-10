@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseGo | Iniciar sesión</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="login-page">
+
+    <main class="login-container">
+
+        <section class="login-info">
+            <h1>PulseGo</h1>
+
+            <div class="logo-placeholder"></div>
+
+            <h2>
+                Anticipá la demanda de turnos
+                y planificá la capacidad antes
+                de la saturación.
+            </h2>
+
+            <p>
+                Alertas con semáforo y acciones sugeridas<br>
+                Calendario centralizado de capacidad
+            </p>
+        </section>
+
+        <section class="login-form-container">
+            <div class="login-card">
+
+                <h2>Iniciar sesión</h2>
+                <p>Ingresá con tu usuario de la organización</p>
+
+                <form action="dashboard.html">
+
+                    <label for="email">Correo electrónico</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="laura.m@organizacion.org"
+                        required
+                    >
+
+                    <label for="password">Contraseña</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Contraseña"
+                        required
+                    >
+
+                    <div class="login-options">
+                        <label>
+                            <input type="checkbox" checked>
+                            Mantener sesión iniciada
+                        </label>
+
+                        <a href="#">¿Olvidaste tu contraseña?</a>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        Ingresar
+                    </button>
+
+                </form>
+
+                <div class="login-footer">
+                    <p>
+                        El acceso lo otorga un administrador
+                        de tu organización.
+                    </p>
+
+                    <a href="#">¿No tenés usuario? Solicitá acceso</a>
+                </div>
+
+            </div>
+
+            <p class="security-text">
+                Verificación en dos pasos recomendada para
+                el acceso a información de salud.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseGo | Carga de Datos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- MENÚ LATERAL -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>✦ PulseGo</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" >
+                    ▦ Dashboard
+                </a>
+
+                <a href="demanda.html">
+                    ▧ Demanda proyectada
+                </a>
+
+                <a href="capacidad.html">
+                    ▥ Capacidad vs. demanda
+                </a>
+
+                <a href="precision.html">
+                    ◎ Precisión del modelo
+                </a>
+
+                <a href="carga-datos.html" class="active" aria-current="page">
+                    ☁ Carga de datos
+                </a>
+
+                <a href="reportes.html">
+                    ◕ Reportes
+                </a>
+
+                <hr>
+
+                <p class="sidebar-section">ADMINISTRACIÓN</p>
+
+                <a href="usuarios.html">
+                    ♧ Usuarios y roles
+                </a>
+
+            </nav>
+
+            <div class="sidebar-user">
+                <div class="user-avatar">LM</div>
+
+                <div>
+                    <strong>Laura M.</strong>
+                    <small>Responsable de planificación</small>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="dashboard-main">
+
+            <!-- ENCABEZADO -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Carga de Datos</h1>
+                    <p>
+                        Subí el historial para generar proyecciones
+                    </p>
+                </div>
+
+                <div class="header-user">
+                    <span class="notification">🔔</span>
+
+                    <div class="user-avatar">LM</div>
+
+                    <div>
+                        <strong>Laura M.</strong>
+                        <small>Responsable de planificación</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+
+                
+<main class="dashboard-content">
+
+    <!-- PASOS DE CARGA -->
+    <section class="upload-steps">
+
+        <div class="upload-step active">
+            <span>1</span>
+            <strong>Subir archivos</strong>
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="upload-step">
+            <span>2</span>
+            <strong>Validar</strong>
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="upload-step">
+            <span>3</span>
+            <strong>Confirmar</strong>
+        </div>
+
+    </section>
+
+    <!-- CARGA Y ARCHIVOS ESPERADOS -->
+    <section class="upload-grid">
+
+        <!-- ZONA DE CARGA -->
+        <article class="upload-dropzone" id="dropzone">
+
+            <div class="upload-icon">↥</div>
+
+            <h2>Arrastrá los archivos CSV acá</h2>
+
+            <p>o elegilos desde tu computadora</p>
+
+            <input
+                type="file"
+                id="csv-files"
+                accept=".csv,text/csv"
+                multiple
+                hidden
+            >
+
+            <button
+                type="button"
+                class="btn-purple"
+                id="select-files"
+            >
+                Elegir archivos
+            </button>
+
+            <a href="#" id="download-template">
+                Descargar plantilla de datos
+            </a>
+
+            <p id="upload-message" role="status" aria-live="polite"></p>
+
+        </article>
+
+        <!-- ARCHIVOS ESPERADOS -->
+        <article class="panel expected-files">
+
+            <h3>Archivos esperados</h3>
+
+            <div class="expected-file">
+                <span>Turnos históricos</span>
+                <span class="badge success">● Cargado</span>
+            </div>
+
+            <div class="expected-file">
+                <span>Demanda y capacidad diaria</span>
+                <span class="badge success">● Cargado</span>
+            </div>
+
+            <div class="expected-file">
+                <span>Sedes</span>
+                <span class="badge success">● Cargado</span>
+            </div>
+
+            <div class="expected-file">
+                <span>Especialidades</span>
+                <span class="badge warning">● Pendiente</span>
+            </div>
+
+            <div class="expected-file">
+                <span>Profesionales</span>
+                <span class="badge warning">● Pendiente</span>
+            </div>
+
+        </article>
+
+    </section>
+
+    <!-- VALIDACIÓN -->
+    <section class="panel validation-panel">
+
+        <h3>Validación de los archivos</h3>
+
+        <div class="table-responsive">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Archivo</th>
+                        <th>Filas</th>
+                        <th>Estado</th>
+                        <th>Detalle</th>
+                    </tr>
+                </thead>
+
+                <tbody id="validation-table">
+
+                    <tr>
+                        <td><strong>fact_turnos_historicos.csv</strong></td>
+                        <td>260.260</td>
+                        <td>
+                            <span class="badge success">● Válido</span>
+                        </td>
+                        <td>Sin errores</td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>agg_demanda_capacidad_diaria.csv</strong></td>
+                        <td>—</td>
+                        <td>
+                            <span class="badge warning">● Con avisos</span>
+                        </td>
+                        <td>Filas con capacidad vacía (ejemplo)</td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>dim_sedes.csv</strong></td>
+                        <td>3</td>
+                        <td>
+                            <span class="badge success">● Válido</span>
+                        </td>
+                        <td>Sin errores</td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>dim_profesionales.csv</strong></td>
+                        <td>30</td>
+                        <td>
+                            <span class="badge warning">● Aviso</span>
+                        </td>
+                        <td>Archivo duplicado detectado</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="validation-summary">
+            Resumen de ejemplo: se puede confirmar corrigiendo
+            o ignorando los avisos.
+        </div>
+
+    </section>
+
+    <!-- BOTONES INFERIORES -->
+    <div class="upload-actions">
+
+        <a href="dashboard.html" class="btn-outline">
+            Volver
+        </a>
+
+        <button
+            type="button"
+            class="btn-purple"
+            id="confirm-upload"
+        >
+            Confirmar y cargar
+        </button>
+
+    </div>
+
+</main>
+            
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

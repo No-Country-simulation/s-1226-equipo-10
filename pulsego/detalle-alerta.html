@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseGo | Detalle de A lerta</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- MENÚ LATERAL -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>✦ PulseGo</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="active">
+                    ▦ Dashboard
+                </a>
+
+                <a href="demanda.html">
+                    ▧ Demanda proyectada
+                </a>
+
+                <a href="capacidad.html">
+                    ▥ Capacidad vs. demanda
+                </a>
+
+                <a href="precision.html">
+                    ◎ Precisión del modelo
+                </a>
+
+                <a href="carga-datos.html">
+                    ☁ Carga de datos
+                </a>
+
+                <a href="reportes.html">
+                    ◕ Reportes
+                </a>
+
+                <hr>
+
+                <p class="sidebar-section">ADMINISTRACIÓN</p>
+
+                <a href="usuarios.html">
+                    ♧ Usuarios y roles
+                </a>
+
+            </nav>
+
+            <div class="sidebar-user">
+                <div class="user-avatar">LM</div>
+
+                <div>
+                    <strong>Laura M.</strong>
+                    <small>Responsable de planificación</small>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="dashboard-main">
+
+            <!-- ENCABEZADO -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Detalle de Alerta</h1>
+                    <p>
+                    Dashboard / Detalle de alerta
+                    </p>
+                </div>
+
+                <div class="header-user">
+                    <span class="notification">🔔</span>
+
+                    <div class="user-avatar">LM</div>
+
+                    <div>
+                        <strong>Laura M.</strong>
+                        <small>Responsable de planificación</small>
+                    </div>
+                </div>
+
+            </header>
+
+ <main class="dashboard-content">
+
+        
+    <!-- RESUMEN DE ALERTA -->
+    <section class="panel alert-summary">
+
+        <div>
+            <span class="badge danger">● Saturación</span>
+
+            <h2>Cardiología · Central · lunes 10-13 h</h2>
+
+            <p>
+                Ocupación esperada 118% · semana 52 ·
+                ▲ 14% vs. semana previa
+            </p>
+        </div>
+
+        <div class="alert-precision">
+            <span class="badge">Precisión estimada: media</span>
+            <p>Error histórico en esta franja: 3,1%</p>
+        </div>
+
+    </section>
+
+    <!-- CONTENIDO DE ALERTA -->
+    <section class="alert-detail-grid">
+
+        <!-- COLUMNA IZQUIERDA -->
+        <div class="alert-left">
+
+            <article class="panel">
+
+                <div class="chart-header">
+                    <h3>Demanda proyectada vs. capacidad</h3>
+                    <span class="badge projected">Proyectado</span>
+                </div>
+
+                <div class="alert-chart">
+
+                    <svg viewBox="0 0 700 250"
+                         preserveAspectRatio="none"
+                         role="img"
+                         aria-label="Demanda proyectada frente a capacidad">
+
+                        <line x1="0" y1="40" x2="700" y2="40"
+                              class="grid-line"/>
+
+                        <line x1="0" y1="120" x2="700" y2="120"
+                              class="capacity-line"/>
+
+                        <line x1="0" y1="200" x2="700" y2="200"
+                              class="grid-line"/>
+
+                        <polyline
+                            points="
+                            0,190
+                            140,170
+                            280,180
+                            420,145
+                            560,120
+                            700,65
+                            "
+                            class="projected-line"
+                        />
+
+                        <circle cx="700" cy="65" r="7"
+                                fill="#dc2626"/>
+
+                    </svg>
+
+                    <div class="chart-weeks">
+                        <span>Sem 47</span>
+                        <span>Sem 48</span>
+                        <span>Sem 49</span>
+                        <span>Sem 50</span>
+                        <span>Sem 51</span>
+                        <span>Sem 52</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- FACTORES -->
+            <article class="panel factors-panel">
+
+                <h3>Por qué se espera esta demanda</h3>
+
+                <div class="factor">
+                    <div class="factor-header">
+                        <strong>Estacionalidad</strong>
+                        <span>Influencia alta</span>
+                    </div>
+
+                    <div class="factor-progress">
+                        <div style="width: 86%"></div>
+                    </div>
+                </div>
+
+                <div class="factor">
+                    <div class="factor-header">
+                        <strong>Día de la semana (lunes)</strong>
+                        <span>Influencia alta</span>
+                    </div>
+
+                    <div class="factor-progress">
+                        <div style="width: 72%"></div>
+                    </div>
+                </div>
+
+                <div class="factor">
+                    <div class="factor-header">
+                        <strong>Anticipación de los turnos</strong>
+                        <span>Influencia media</span>
+                    </div>
+
+                    <div class="factor-progress">
+                        <div style="width: 44%"></div>
+                    </div>
+                </div>
+
+                <div class="factor">
+                    <div class="factor-header">
+                        <strong>Tendencia reciente</strong>
+                        <span>Influencia media</span>
+                    </div>
+
+                    <div class="factor-progress">
+                        <div style="width: 60%"></div>
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+
+        <!-- COLUMNA DERECHA -->
+        <article class="panel actions-panel">
+
+            <h3>Acciones sugeridas</h3>
+
+            <p>
+                Elegí un ajuste y compará su efecto en el semáforo
+            </p>
+
+            <form id="alert-form">
+
+                <label class="action-option selected">
+
+                    <input type="radio"
+                           name="action"
+                           value="abrir"
+                           checked>
+
+                    <div>
+                        <strong>
+                            Abrir 12 turnos más el lunes 10-13 h
+                        </strong>
+
+                        <small>Ocupación esperada</small>
+
+                        <p>118% → 96%</p>
+                    </div>
+
+                    <span class="badge warning">Atención</span>
+
+                </label>
+
+                <label class="action-option">
+
+                    <input type="radio"
+                           name="action"
+                           value="mover">
+
+                    <div>
+                        <strong>
+                            Mover 8 turnos desde el sábado
+                        </strong>
+
+                        <small>Ocupación esperada</small>
+
+                        <p>118% → 104%</p>
+                    </div>
+
+                    <span class="badge danger">Saturación</span>
+
+                </label>
+
+                <label class="action-option">
+
+                    <input type="radio"
+                           name="action"
+                           value="profesional">
+
+                    <div>
+                        <strong>
+                            Sumar un profesional en la franja
+                        </strong>
+
+                        <small>Ocupación esperada</small>
+
+                        <p>118% → 88%</p>
+                    </div>
+
+                    <span class="badge success">Equilibrio</span>
+
+                </label>
+
+                <div class="decision-note">
+
+                    <label for="decision">
+                        Nota de la decisión (opcional)
+                    </label>
+
+                    <textarea
+                        id="decision"
+                        rows="4"
+                        placeholder="Escribí el motivo o un comentario..."
+                    ></textarea>
+
+                </div>
+
+                <div class="action-buttons">
+
+                    <button type="submit" class="btn-purple">
+                        Aplicar ajuste
+                    </button>
+
+                    <button type="button"
+                            class="btn-outline"
+                            id="discard-action">
+                        Descartar con motivo
+                    </button>
+
+                </div>
+
+                <p id="action-message"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+            <p class="action-help">
+                Al aplicar, la decisión queda registrada
+                y se compara luego con lo ocurrido en
+                Precisión del modelo.
+            </p>
+
+        </article>
+
+    </section>
+
+</main>
+
+            
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

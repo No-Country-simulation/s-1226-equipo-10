@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseGo | Usuarios y Roles</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- MENÚ LATERAL -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>✦ PulseGo</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" >
+                    ▦ Dashboard
+                </a>
+
+                <a href="demanda.html">
+                    ▧ Demanda proyectada
+                </a>
+
+                <a href="capacidad.html">
+                    ▥ Capacidad vs. demanda
+                </a>
+
+                <a href="precision.html">
+                    ◎ Precisión del modelo
+                </a>
+
+                <a href="carga-datos.html">
+                    ☁ Carga de datos
+                </a>
+
+                <a href="reportes.html">
+                    ◕ Reportes
+                </a>
+
+                <hr>
+
+                <p class="sidebar-section">ADMINISTRACIÓN</p>
+
+                <a href="usuarios.html" class="active" aria-current="page">
+                    ♧ Usuarios y roles
+                </a>
+
+            </nav>
+
+            <div class="sidebar-user">
+                <div class="user-avatar">LM</div>
+
+                <div>
+                    <strong>Laura M.</strong>
+                    <small>Responsable de planificación</small>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="dashboard-main">
+
+            <!-- ENCABEZADO -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Usuarios y Roles</h1>
+                    <p>
+                        Quién puede acceder a la plataforma y con qué permisos
+                    </p>
+                </div>
+
+                <div class="header-user">
+                    <span class="notification">🔔</span>
+
+                    <div class="user-avatar">LM</div>
+
+                    <div>
+                        <strong>Laura M.</strong>
+                        <small>Responsable de planificación</small>
+                    </div>
+                </div>
+
+            </header>
+
+            <main class="dashboard-content">
+
+                
+
+    <!-- BUSCADOR Y FILTROS -->
+    <section class="users-filters">
+
+        <input
+            type="search"
+            id="search-users"
+            placeholder="Buscar por nombre o correo"
+            aria-label="Buscar usuarios"
+        >
+
+        <select id="filter-role" aria-label="Filtrar por rol">
+            <option value="todos">Rol: Todos</option>
+            <option value="planificacion">Responsable de planificación</option>
+            <option value="coordinacion">Coordinador/a de sede</option>
+            <option value="especialidad">Jefe/a de especialidad</option>
+            <option value="direccion">Dirección</option>
+            <option value="administracion">Administrador/a</option>
+        </select>
+
+        <select id="filter-site" aria-label="Filtrar por sede">
+            <option value="todos">Sede: Todas</option>
+            <option value="central">Central</option>
+            <option value="norte">Norte</option>
+            <option value="sur">Sur</option>
+        </select>
+
+        <select id="filter-status" aria-label="Filtrar por estado">
+            <option value="todos">Estado: Todos</option>
+            <option value="activo">Activo</option>
+            <option value="pendiente">Invitación pendiente</option>
+        </select>
+
+        <button type="button" class="btn-purple" id="invite-user">
+            + Invitar usuario
+        </button>
+
+    </section>
+
+    <!-- TABLA DE USUARIOS -->
+    <section class="panel users-panel">
+
+        <div class="table-responsive">
+
+            <table class="users-table">
+
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Rol</th>
+                        <th>Alcance</th>
+                        <th>Estado</th>
+                        <th>Último acceso</th>
+                    </tr>
+                </thead>
+
+                <tbody id="users-table-body">
+
+                    <tr data-role="planificacion"
+                        data-site="todos"
+                        data-status="activo">
+
+                        <td><strong>Laura M.</strong></td>
+                        <td>laura.m@ejemplo.org</td>
+
+                        <td>
+                            <span class="role-badge">
+                                Responsable de planificación
+                            </span>
+                        </td>
+
+                        <td>Todas las sedes</td>
+
+                        <td>
+                            <span class="badge success">● Activo</span>
+                        </td>
+
+                        <td>Hoy 09:12</td>
+                    </tr>
+
+                    <tr data-role="coordinacion"
+                        data-site="central"
+                        data-status="activo">
+
+                        <td><strong>Martín R.</strong></td>
+                        <td>martin.r@ejemplo.org</td>
+
+                        <td>
+                            <span class="role-badge">
+                                Coordinador/a de sede
+                            </span>
+                        </td>
+
+                        <td>Sede Central</td>
+
+                        <td>
+                            <span class="badge success">● Activo</span>
+                        </td>
+
+                        <td>Ayer</td>
+                    </tr>
+
+                    <tr data-role="especialidad"
+                        data-site="todos"
+                        data-status="activo">
+
+                        <td><strong>Sofía G.</strong></td>
+                        <td>sofia.g@ejemplo.org</td>
+
+                        <td>
+                            <span class="role-badge">
+                                Jefe/a de especialidad
+                            </span>
+                        </td>
+
+                        <td>Cardiología</td>
+
+                        <td>
+                            <span class="badge success">● Activo</span>
+                        </td>
+
+                        <td>15/12</td>
+                    </tr>
+
+                    <tr data-role="direccion"
+                        data-site="todos"
+                        data-status="activo">
+
+                        <td><strong>Diego P.</strong></td>
+                        <td>diego.p@ejemplo.org</td>
+
+                        <td>
+                            <span class="role-badge">
+                                Dirección
+                            </span>
+                        </td>
+
+                        <td>Todas las sedes</td>
+
+                        <td>
+                            <span class="badge success">● Activo</span>
+                        </td>
+
+                        <td>12/12</td>
+                    </tr>
+
+                    <tr data-role="administracion"
+                        data-site="todos"
+                        data-status="activo">
+
+                        <td><strong>Carla T.</strong></td>
+                        <td>carla.t@ejemplo.org</td>
+
+                        <td>
+                            <span class="role-badge">
+                                Administrador/a
+                            </span>
+                        </td>
+
+                        <td>No aplica</td>
+
+                        <td>
+                            <span class="badge success">● Activo</span>
+                        </td>
+
+                        <td>Hoy 08:40</td>
+                    </tr>
+
+                    <tr data-role="coordinacion"
+                        data-site="norte"
+                        data-status="pendiente">
+
+                        <td><strong>Nuevo usuario</strong></td>
+                        <td>nuevo@ejemplo.org</td>
+
+                        <td>
+                            <span class="role-badge">
+                                Coordinador/a de sede
+                            </span>
+                        </td>
+
+                        <td>Sede Norte</td>
+
+                        <td>
+                            <span class="badge warning">
+                                ● Invitación pendiente
+                            </span>
+                        </td>
+
+                        <td>—</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p id="users-message" role="status" aria-live="polite"></p>
+
+    </section>
+
+    <!-- PERMISOS -->
+    <section class="panel permissions-panel">
+
+        <h3>Permisos por rol (propuesta, a validar)</h3>
+
+        <div class="table-responsive">
+
+            <table class="permissions-table">
+
+                <thead>
+                    <tr>
+                        <th>Permiso</th>
+                        <th>Responsable de planificación</th>
+                        <th>Coordinador/a de sede</th>
+                        <th>Jefe/a de especialidad</th>
+                        <th>Dirección</th>
+                        <th>Administrador/a</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Ver dashboard y calendario</td>
+                        <td><span class="permission-full">Total</span></td>
+                        <td><span class="permission-limited">Su sede</span></td>
+                        <td><span class="permission-limited">Su especialidad</span></td>
+                        <td><span class="permission-limited">Solo lectura</span></td>
+                        <td><span class="permission-full">Total</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Ver demanda proyectada y capacidad</td>
+                        <td><span class="permission-full">Total</span></td>
+                        <td><span class="permission-limited">Su sede</span></td>
+                        <td><span class="permission-limited">Su especialidad</span></td>
+                        <td><span class="permission-limited">Solo lectura</span></td>
+                        <td><span class="permission-full">Total</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Ver precisión del modelo</td>
+                        <td><span class="permission-full">Total</span></td>
+                        <td><span class="permission-limited">Su sede</span></td>
+                        <td><span class="permission-limited">Su especialidad</span></td>
+                        <td><span class="permission-limited">Solo lectura</span></td>
+                        <td><span class="permission-full">Total</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Cargar datos históricos</td>
+                        <td><span class="permission-full">Total</span></td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td><span class="permission-full">Total</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Aplicar y registrar ajustes</td>
+                        <td><span class="permission-full">Total</span></td>
+                        <td><span class="permission-limited">Su sede</span></td>
+                        <td><span class="permission-limited">Proponer</span></td>
+                        <td>—</td>
+                        <td><span class="permission-full">Total</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Configurar umbrales del semáforo</td>
+                        <td><span class="permission-full">Total</span></td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td><span class="permission-full">Total</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Gestionar usuarios y roles</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td><span class="permission-full">Total</span></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="permissions-note">
+            Recepción y médicos quedan fuera del MVP v1.
+            Roles y permisos: propuesta a validar en entrevistas.
+        </p>
+
+    </section>
+
+</main>
+
+        
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

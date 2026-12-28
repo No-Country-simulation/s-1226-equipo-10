@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseGo | Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- MENÚ LATERAL -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>✦ PulseGo</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="active">
+                    ▦ Dashboard
+                </a>
+
+                <a href="demanda.html">
+                    ▧ Demanda proyectada
+                </a>
+
+                <a href="capacidad.html">
+                    ▥ Capacidad vs. demanda
+                </a>
+
+                <a href="precision.html">
+                    ◎ Precisión del modelo
+                </a>
+
+                <a href="carga-datos.html">
+                    ☁ Carga de datos
+                </a>
+
+                <a href="reportes.html">
+                    ◕ Reportes
+                </a>
+
+                <hr>
+
+                <p class="sidebar-section">ADMINISTRACIÓN</p>
+
+                <a href="usuarios.html">
+                    ♧ Usuarios y roles
+                </a>
+
+            </nav>
+
+            <div class="sidebar-user">
+                <div class="user-avatar">LM</div>
+
+                <div>
+                    <strong>Laura M.</strong>
+                    <small>Responsable de planificación</small>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="dashboard-main">
+
+            <!-- ENCABEZADO -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>
+                        Centro de operaciones: KPI, calendario centralizado
+                        y balance de capacidad
+                    </p>
+                </div>
+
+                <div class="header-user">
+                    <span class="notification">🔔</span>
+
+                    <div class="user-avatar">LM</div>
+
+                    <div>
+                        <strong>Laura M.</strong>
+                        <small>Responsable de planificación</small>
+                    </div>
+                </div>
+
+            </header>
+
+            <main class="dashboard-content">
+
+                <!-- FILTROS -->
+                <section class="dashboard-filters">
+
+                    <select aria-label="Filtrar por sede">
+                        <option>Sede: Todas</option>
+                        <option>Central</option>
+                        <option>Norte</option>
+                        <option>Sur</option>
+                    </select>
+
+                    <select aria-label="Filtrar por especialidad">
+                        <option>Especialidad: Todas</option>
+                        <option>Cardiología</option>
+                        <option>Traumatología</option>
+                        <option>Pediatría</option>
+                        <option>Medicina General</option>
+                    </select>
+
+                    <select aria-label="Filtrar por período">
+                        <option>Período: 4 semanas</option>
+                        <option>2 semanas</option>
+                        <option>8 semanas</option>
+                    </select>
+
+                    <button class="btn-outline">
+                        Cargar datos
+                    </button>
+
+                    <a href="detalle-alerta.html" class="btn-purple">
+                        Ver alertas
+                    </a>
+                    <a href="dashboard-v2.html" class="btn-outline">
+                         Ver Dashboard V2
+                    </a>
+
+                </section>
+
+                <!-- TARJETAS KPI -->
+                <section class="kpi-grid">
+
+                    <article class="kpi-card">
+                        <p>Demanda proyectada (7 días)</p>
+                        <h2>6.480</h2>
+                        <span class="positive">▲ 8% vs. semana previa</span>
+                    </article>
+
+                    <article class="kpi-card">
+                        <p>Capacidad disponible</p>
+                        <h2>6.200</h2>
+                        <span>Próximos 7 días</span>
+                    </article>
+
+                    <article class="kpi-card">
+                        <p>Ocupación esperada</p>
+                        <h2>104%</h2>
+                        <span class="badge danger">Saturación</span>
+                    </article>
+
+                    <article class="kpi-card">
+                        <p>Alertas activas</p>
+                        <h2>5</h2>
+                        <span>3 saturación · 2 baja utilización</span>
+                    </article>
+
+                    <article class="kpi-card">
+                        <p>Precisión (26 semanas)</p>
+                        <h2>97,6%</h2>
+                        <span>Error semanal 2,4%</span>
+                    </article>
+
+                </section>
+
+                <!-- CALENDARIO Y ALERTAS -->
+                <section class="dashboard-grid">
+
+                    <article class="panel calendar-panel">
+
+                        <h3>Calendario de capacidad</h3>
+                        <p>Por estado por día · diciembre 2026</p>
+
+                        <div class="calendar">
+
+                            <div class="calendar-day-name">Lun</div>
+                            <div class="calendar-day-name">Mar</div>
+                            <div class="calendar-day-name">Mié</div>
+                            <div class="calendar-day-name">Jue</div>
+                            <div class="calendar-day-name">Vie</div>
+                            <div class="calendar-day-name">Sáb</div>
+                            <div class="calendar-day-name">Dom</div>
+
+                            <div class="calendar-day muted">30</div>
+                            <div class="calendar-day muted">1</div>
+                            <div class="calendar-day muted">2</div>
+                            <div class="calendar-day muted">3</div>
+                            <div class="calendar-day muted">4</div>
+                            <div class="calendar-day muted">5</div>
+                            <div class="calendar-day muted">6</div>
+
+                            <div class="calendar-day muted">7</div>
+                            <div class="calendar-day muted">8</div>
+                            <div class="calendar-day muted">9</div>
+                            <div class="calendar-day muted">10</div>
+                            <div class="calendar-day muted">11</div>
+                            <div class="calendar-day muted">12</div>
+                            <div class="calendar-day muted">13</div>
+
+                            <div class="calendar-day muted">14</div>
+                            <div class="calendar-day muted">15</div>
+                            <div class="calendar-day muted">16</div>
+                            <div class="calendar-day warning">17 <span>99%</span></div>
+                            <div class="calendar-day warning">18 <span>94%</span></div>
+                            <div class="calendar-day warning">19 <span>68%</span></div>
+                            <div class="calendar-day">20</div>
+
+                            <div class="calendar-day danger selected">21 <span>111%</span></div>
+                            <div class="calendar-day danger">22 <span>105%</span></div>
+                            <div class="calendar-day warning">23 <span>98%</span></div>
+                            <div class="calendar-day warning">24 <span>90%</span></div>
+                            <div class="calendar-day">25 <span>Feriado</span></div>
+                            <div class="calendar-day warning">26 <span>64%</span></div>
+                            <div class="calendar-day">27</div>
+
+                            <div class="calendar-day danger">28 <span>112%</span></div>
+                            <div class="calendar-day danger">29 <span>105%</span></div>
+                            <div class="calendar-day warning">30 <span>97%</span></div>
+                            <div class="calendar-day success">31 <span>85%</span></div>
+                            <div class="calendar-day">1</div>
+                            <div class="calendar-day warning">2 <span>66%</span></div>
+                            <div class="calendar-day">3</div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- ALERTAS -->
+                    <article class="panel alerts-panel">
+
+                        <h3>Lunes 21 de diciembre</h3>
+
+                        <span class="badge danger">
+                            🔴 Saturación · 111%
+                        </span>
+
+                        <div class="alert-item">
+                            <div>
+                                <h4>Cardiología</h4>
+                                <p>Central · 10-13 h</p>
+                            </div>
+                            <strong>118%</strong>
+                        </div>
+
+                        <div class="alert-item">
+                            <div>
+                                <h4>Traumatología</h4>
+                                <p>Norte · 10-13 h</p>
+                            </div>
+                            <strong>112%</strong>
+                        </div>
+
+                        <div class="alert-item">
+                            <div>
+                                <h4>Medicina General</h4>
+                                <p>Sur · 7-10 h</p>
+                            </div>
+                            <strong>109%</strong>
+                        </div>
+
+                        <p class="alert-event">
+                            Evento: pico de demanda en Cardiología
+                        </p>
+
+                        <a href="detalle-alerta.html" class="btn-purple full">
+                            Abrir detalle de la alerta
+                        </a>
+
+                    </article>
+
+                </section>
+
+                <!-- BALANCE -->
+                <section class="dashboard-grid">
+
+                    <article class="panel">
+
+                        <h3>Balance demanda vs. capacidad · próxima semana</h3>
+
+                        <div class="table-responsive">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Especialidad</th>
+                                        <th>Demanda</th>
+                                        <th>Capacidad</th>
+                                        <th>Balance</th>
+                                        <th>Ocupación</th>
+                                        <th>Estado</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <tr>
+                                        <td>Medicina General</td>
+                                        <td>1.900</td>
+                                        <td>1.700</td>
+                                        <td>-200</td>
+                                        <td>112%</td>
+                                        <td><span class="badge danger">Saturación</span></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Cardiología</td>
+                                        <td>1.340</td>
+                                        <td>1.100</td>
+                                        <td>-240</td>
+                                        <td>122%</td>
+                                        <td><span class="badge danger">Saturación</span></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Pediatría</td>
+                                        <td>1.200</td>
+                                        <td>1.300</td>
+                                        <td>+100</td>
+                                        <td>92%</td>
+                                        <td><span class="badge warning">Atención</span></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Dermatología</td>
+                                        <td>590</td>
+                                        <td>900</td>
+                                        <td>+310</td>
+                                        <td>66%</td>
+                                        <td><span class="badge warning">Atención</span></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Traumatología</td>
+                                        <td>1.450</td>
+                                        <td>1.200</td>
+                                        <td>-250</td>
+                                        <td>121%</td>
+                                        <td><span class="badge danger">Saturación</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                    </article>
+
+                    <article class="panel">
+
+                        <h3>Balance por sede</h3>
+
+                        <div class="site-balance">
+                            <span>Central</span>
+                            <div class="progress"><div style="width: 95%"></div></div>
+                            <strong>106%</strong>
+                        </div>
+
+                        <div class="site-balance">
+                            <span>Norte</span>
+                            <div class="progress"><div style="width: 92%"></div></div>
+                            <strong>105%</strong>
+                        </div>
+
+                        <div class="site-balance">
+                            <span>Sur</span>
+                            <div class="progress"><div style="width: 89%"></div></div>
+                            <strong>101%</strong>
+                        </div>
+
+                        <p class="data-date">
+                            🟢 Datos al 30/11/2026 · 5 archivos cargados
+                        </p>
+
+                        <a href="carga-datos.html">Actualizar datos →</a>
+
+                    </article>
+
+                </section>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
