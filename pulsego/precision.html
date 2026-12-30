@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PulseGo | Precisión del modelo</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="dashboard-page precision-page">
+
+    <div class="dashboard-layout">
+
+        <!-- MENÚ LATERAL -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>✦ PulseGo</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">
+                    ▦ Dashboard
+                </a>
+
+                <a href="demanda.html">
+                    ▧ Demanda proyectada
+                </a>
+
+                <a href="capacidad.html">
+                    ▥ Capacidad vs. demanda
+                </a>
+
+                <a href="precision.html" class="active" aria-current="page">
+                    ◎ Precisión del modelo
+                </a>
+
+                <a href="carga-datos.html">
+                    ☁ Carga de datos
+                </a>
+
+                <a href="reportes.html">
+                    ◕ Reportes
+                </a>
+
+                <hr>
+
+                <p class="sidebar-section">ADMINISTRACIÓN</p>
+
+                <a href="usuarios.html">
+                    ♧ Usuarios y roles
+                </a>
+
+            </nav>
+
+            <div class="sidebar-user">
+
+                <div class="user-avatar">LM</div>
+
+                <div>
+                    <strong>Laura M.</strong>
+                    <small>Responsable de planificación</small>
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="dashboard-main">
+
+            <!-- ENCABEZADO -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Precisión del modelo</h1>
+                    <p>
+                        Qué tan bien acertó la proyección y qué pasó
+                        con cada decisión
+                    </p>
+                </div>
+
+                <div class="header-user">
+
+                    <span class="notification" aria-label="Notificaciones">
+                        🔔
+                    </span>
+
+                    <div class="user-avatar">LM</div>
+
+                    <div>
+                        <strong>Laura M.</strong>
+                        <small>Responsable de planificación</small>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <main class="dashboard-content">
+
+                <!-- INDICADORES DE PRECISIÓN -->
+                <section class="precision-kpi-grid"
+                         aria-label="Indicadores de precisión">
+
+                    <article class="panel precision-kpi">
+
+                        <p>Error semanal (últimas 26 semanas)</p>
+
+                        <div class="precision-kpi-value">
+                            <h2>2,4%</h2>
+
+                            <span class="badge success">
+                                ● Dentro del objetivo
+                            </span>
+                        </div>
+
+                    </article>
+
+                    <article class="panel precision-kpi">
+
+                        <p>Tendencia a sobreestimar</p>
+
+                        <div class="precision-kpi-value">
+                            <h2>+0,8%</h2>
+
+                            <span class="badge warning">
+                                ● Leve sobreestimación
+                            </span>
+                        </div>
+
+                    </article>
+
+                    <article class="panel precision-kpi">
+
+                        <p>Semanas dentro del rango esperado</p>
+
+                        <div class="precision-kpi-value">
+                            <h2>23 de 26</h2>
+
+                            <span class="badge success">
+                                ● 88% de aciertos
+                            </span>
+                        </div>
+
+                    </article>
+
+                </section>
+
+                <!-- GRÁFICO Y ERROR POR ESPECIALIDAD -->
+                <section class="precision-main-grid">
+
+                    <!-- GRÁFICO -->
+                    <article class="panel precision-chart-panel">
+
+                        <div class="precision-chart-header">
+
+                            <h3>Proyectado vs. real</h3>
+
+                            <div class="precision-legend">
+                                <span class="precision-tag real">
+                                    Real
+                                </span>
+
+                                <span class="precision-tag projected">
+                                    Proyectado
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <div class="precision-chart">
+
+                            <svg viewBox="0 0 800 260"
+                                 preserveAspectRatio="none"
+                                 role="img"
+                                 aria-label="Comparación ilustrativa entre demanda real y proyectada de las semanas 44 a 52">
+
+                                
+                     <!-- CUADRÍCULA -->
+                                <line x1="0" y1="30" x2="800" y2="30"
+                                      class="precision-grid-line"/>
+
+                                <line x1="0" y1="95" x2="800" y2="95"
+                                      class="precision-grid-line"/>
+
+                                <line x1="0" y1="160" x2="800" y2="160"
+                                      class="precision-grid-line"/>
+
+                                <line x1="0" y1="225" x2="800" y2="225"
+                                      class="precision-grid-line"/>
+
+                                <!-- LÍNEA REAL -->
+                                <polyline
+                                    points="
+                                    0,105
+                                    100,88
+                                    200,95
+                                    300,72
+                                    400,78
+                                    500,60
+                                    600,68
+                                    700,48
+                                    800,56
+                                    "
+                                    class="precision-real-line"
+                                />
+
+                                <!-- LÍNEA PROYECTADA -->
+                                <polyline
+                                    points="
+                                    0,112
+                                    100,95
+                                    200,107
+                                    300,80
+                                    400,93
+                                    500,68
+                                    600,83
+                                    700,55
+                                    800,70
+                                    "
+                                    class="precision-projected-line"
+                                />
+
+                            </svg>
+
+                            <div class="precision-chart-weeks">
+                                <span>Sem 44</span>
+                                <span>Sem 46</span>
+                                <span>Sem 48</span>
+                                <span>Sem 50</span>
+                                <span>Sem 52</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- ERROR POR ESPECIALIDAD -->
+                    <article class="panel precision-error-panel">
+
+                        <h3>Error por especialidad</h3>
+
+                        <div class="specialty-error">
+
+                            <span>Medicina General</span>
+
+                            <div class="error-track">
+                                <div class="error-fill"
+                                     style="width: 65%"></div>
+                            </div>
+
+                            <strong>2,6%</strong>
+
+                        </div>
+
+                        <div class="specialty-error">
+
+                            <span>Cardiología</span>
+
+                            <div class="error-track">
+                                <div class="error-fill"
+                                     style="width: 52.5%"></div>
+                            </div>
+
+                            <strong>2,1%</strong>
+
+                        </div>
+
+                        <div class="specialty-error">
+
+                            <span>Pediatría</span>
+
+                            <div class="error-track">
+                                <div class="error-fill warning"
+                                     style="width: 85%"></div>
+                            </div>
+
+                            <strong>3,4%</strong>
+
+                        </div>
+
+                        <div class="specialty-error">
+
+                            <span>Dermatología</span>
+
+                            <div class="error-track">
+                                <div class="error-fill"
+                                     style="width: 75%"></div>
+                            </div>
+
+                            <strong>3%</strong>
+
+                        </div>
+
+                        <div class="specialty-error">
+
+                            <span>Traumatología</span>
+
+                            <div class="error-track">
+                                <div class="error-fill"
+                                     style="width: 70%"></div>
+                            </div>
+
+                            <strong>2,8%</strong>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+                <!-- HISTORIAL -->
+                <section class="panel precision-history-panel">
+
+                    <h3>Historial de decisiones y resultados</h3>
+
+                    <div class="table-responsive">
+
+                        <table class="precision-history-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Fecha</th>
+                                    <th>Alerta</th>
+                                    <th>Acción aplicada</th>
+                                    <th>Ocupación proyectada</th>
+                                    <th>Ocupación real</th>
+                                    <th>Resultado</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>08/12</td>
+
+                                    <td>
+                                        <strong>
+                                            Cardiología · Central · lunes 10-13 h
+                                        </strong>
+                                    </td>
+
+                                    <td>Abrir 12 turnos más</td>
+
+                                    <td>118% → 96%</td>
+
+                                    <td>98%</td>
+
+                                    <td>
+                                        <span class="badge success">
+                                            ● Cumplido
+                                        </span>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>01/12</td>
+
+                                    <td>
+                                        <strong>
+                                            Traumatología · Norte · lunes 10-13 h
+                                        </strong>
+                                    </td>
+
+                                    <td>Mover 8 turnos desde sábado</td>
+
+                                    <td>112% → 104%</td>
+
+                                    <td>106%</td>
+
+                                    <td>
+                                        <span class="badge warning">
+                                            ● Parcial
+                                        </span>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>24/11</td>
+
+                                    <td>
+                                        <strong>
+                                            Pediatría · Sur · martes 7-10 h
+                                        </strong>
+                                    </td>
+
+                                    <td>Descartada</td>
+
+                                    <td>109%</td>
+
+                                    <td>111%</td>
+
+                                    <td>
+                                        <span class="precision-tag real">
+                                            Sin ajuste
+                                        </span>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>17/11</td>
+
+                                    <td>
+                                        <strong>
+                                            Dermatología · Central · sábado
+                                        </strong>
+                                    </td>
+
+                                    <td>Sumar horario</td>
+
+                                    <td>58% → 70%</td>
+
+                                    <td>68%</td>
+
+                                    <td>
+                                        <span class="badge success">
+                                            ● Cumplido
+                                        </span>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>             
